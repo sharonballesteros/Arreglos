@@ -1,0 +1,70 @@
+/* Configuración General */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #121212;
+    color: #e0e0e0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Contenedor Principal */
+.container {
+    text-align: center;
+    background-color: #1e1e1e;
+    padding: 2.5rem;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    width: 90%;
+    max-width: 400px;
+}
+
+h1 {
+    margin-bottom: 1rem;
+    color: #4dabf7;
+    font-size: 1.8rem;
+}
+
+p {
+    font-size: 0.9rem;
+    color: #b0b0b0;
+    margin-bottom: 2rem;
+}
+
+/* Botón Principal */
+.btn-main {
+    background-color: #4dabf7;
+    color: #121212;
+    border: none;
+    padding: 12px 24px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.2s, background-color 0.3s;
+}
+
+.btn-main:hover {
+    background-color: #339af0;
+    transform: translateY(-2px);
+}
+
+.btn-main:active {
+    transform: translateY(0);
+}
+
+/* Pie de página decorativo */
+.footer-info {
+    margin-top: 2rem;
+    font-size: 0.8rem;
+    color: #666;
+    border-top: 1px solid #333;
+    padding-top: 1rem;
+}
